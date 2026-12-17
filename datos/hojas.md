@@ -1,6 +1,10 @@
 # Base de datos: el Sheet
 
-**Sheet:** «Pedidos y audios desde el viernes»
+**CRM actual (desde 17/12/2026):** «CRM Relojería Baltodano», https://claude.ai/artifact/U1shpMXm2aXFPmFaeeXxMy
+Pestañas: «Clientes y pedidos» (una fila por cliente; Estado, Kris, Entrega, Próxima acción, Responsable, Historial), «Bitácora» (una fila por cada cosa que pasa), «Corte Kris», «Inventario».
+Se lee igual que abajo, con el conector Claude Docs. Solo funciona en chats y sesiones que tienen ese conector, no en las tareas programadas.
+
+**Sheet anterior (archivo, hasta ~24/11):** «Pedidos y audios desde el viernes»
 **Link:** https://claude.ai/artifact/NbufuDTd9jMFCvffx59XLR
 **Cómo se lee:** con el conector Claude Docs. Primero `guide(["topic.sheets"])`, después `read` con el link para sacar el nodo `workbook`, y por último `readSheets` / `readCells`. Ningún archivo de este repo tiene una copia de los datos.
 
