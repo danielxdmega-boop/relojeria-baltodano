@@ -20,7 +20,7 @@ Escribí siempre en español, con voseo tico.
 3. **Un precio que ya se le dio a un cliente se respeta**, aunque la lista haya cambiado.
 4. **El inventario del distribuidor puede estar viejo.** Antes de cobrar, confirmá la disponibilidad con Chris.
 5. **No escribás en un chat que Daniel, Manolo o Bryan están atendiendo.**
-6. **No mandés mensajes a clientes ni a Chris sin aprobación de Daniel**, salvo que el archivo del agente diga otra cosa.
+6. **No mandés mensajes a clientes ni a Chris sin aprobación de Daniel**, salvo que el archivo del agente diga otra cosa. El agente de WhatsApp tiene nivel 2: responde solo consultas simples (ver `agentes/whatsapp.md`).
 7. Los audios que no se pueden escuchar se marcan como «Audio sin escuchar». Al cliente no se le dice nada.
 8. Los teléfonos y montos de clientes no salen del negocio. A Chris se le manda solo código y cantidad.
 
