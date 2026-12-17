@@ -11,9 +11,12 @@ Las fórmulas salen de la auditoría del 12/11/2026. `costo` es lo que cobra el 
 - Detal: el precio deja un 23 % de margen sobre el precio final.
 - Mayoreo: 15 % sobre el costo con IVA.
 
+## Redondeo
+
+- **Detal: hacia arriba al colón exacto** (confirmado por Daniel el 17/12/2026). Ejemplo: costo ₡10.000 → ₡14.676. No se sube a ₡…900.
+
 ## Pendiente de confirmar con Daniel
 
-- **El redondeo.** Los precios publicados terminan en ,900 (₡12.900, ₡19.900). Hay que confirmar si el detal se redondea hacia arriba al siguiente ₡…900 o solo al colón. Mientras tanto, `scripts/precio.py` redondea hacia arriba al colón y muestra aparte la sugerencia en ₡…900.
 - **El mayoreo.** Falta saber si también se redondea.
 
 Implementación: `scripts/precio.py`.

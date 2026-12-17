@@ -4,7 +4,7 @@ Uso:
     python3 scripts/precio.py 10000          # detal y mayoreo para un costo
     python3 scripts/precio.py 10000 15500    # varios costos
 
-Ver reglas/precios.md. El redondeo final está pendiente de confirmar.
+Ver reglas/precios.md. Detal: hacia arriba al colón exacto (confirmado).
 """
 import math
 import sys
@@ -24,12 +24,6 @@ def precio_mayoreo(costo: float) -> int:
     return math.ceil(round(costo * IVA * MARGEN_MAYOREO, 6))
 
 
-def a_novecientos(precio: int) -> int:
-    """Sugerencia: el siguiente precio que termina en ,900 (p. ej. 12.345 -> 12.900)."""
-    base = (precio // 1000) * 1000 + 900
-    return base if base >= precio else base + 1000
-
-
 def colones(n: int) -> str:
     return "₡" + f"{n:,}".replace(",", ".")
 
@@ -42,8 +36,7 @@ def main(args: list[str]) -> None:
         costo = float(a.replace(".", "").replace(",", "."))
         d = precio_detal(costo)
         m = precio_mayoreo(costo)
-        print(f"costo {colones(int(costo))}: detal {colones(d)} "
-              f"(sugerido {colones(a_novecientos(d))}), mayoreo {colones(m)}")
+        print(f"costo {colones(int(costo))}: detal {colones(d)}, mayoreo {colones(m)}")
 
 
 if __name__ == "__main__":

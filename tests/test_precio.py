@@ -3,7 +3,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-from precio import a_novecientos, precio_detal, precio_mayoreo  # noqa: E402
+from precio import precio_detal, precio_mayoreo  # noqa: E402
 
 
 def test_detal():
@@ -16,12 +16,7 @@ def test_mayoreo():
     assert precio_mayoreo(10000) == 12995
 
 
-def test_novecientos():
-    assert a_novecientos(12345) == 12900
-    assert a_novecientos(12900) == 12900
-    assert a_novecientos(12950) == 13900
-
 
 if __name__ == "__main__":
-    test_detal(); test_mayoreo(); test_novecientos()
+    test_detal(); test_mayoreo()
     print("ok")
