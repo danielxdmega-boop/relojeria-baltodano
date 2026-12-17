@@ -4,7 +4,7 @@ Uso:
     python3 scripts/precio.py 10000          # detal y mayoreo para un costo
     python3 scripts/precio.py 10000 15500    # varios costos
 
-Ver reglas/precios.md. Detal: hacia arriba al colón exacto (confirmado).
+Ver reglas/precios.md. Detal y mayoreo: hacia arriba al colón exacto (confirmado).
 """
 import math
 import sys
@@ -20,7 +20,7 @@ def precio_detal(costo: float) -> int:
 
 
 def precio_mayoreo(costo: float) -> int:
-    """Precio de mayoreo, redondeado hacia arriba al colón (redondeo por confirmar)."""
+    """Precio de mayoreo, redondeado hacia arriba al colón ."""
     return math.ceil(round(costo * IVA * MARGEN_MAYOREO, 6))
 
 

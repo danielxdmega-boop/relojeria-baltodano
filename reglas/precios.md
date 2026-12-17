@@ -14,9 +14,6 @@ Las fórmulas salen de la auditoría del 12/11/2026. `costo` es lo que cobra el 
 ## Redondeo
 
 - **Detal: hacia arriba al colón exacto** (confirmado por Daniel el 17/12/2026). Ejemplo: costo ₡10.000 → ₡14.676. No se sube a ₡…900.
-
-## Pendiente de confirmar con Daniel
-
-- **El mayoreo.** Falta saber si también se redondea.
+- **Mayoreo: hacia arriba al colón exacto** (confirmado por Daniel el 17/12/2026). Ejemplo: costo ₡10.000 → ₡12.995.
 
 Implementación: `scripts/precio.py`.
