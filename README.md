@@ -33,3 +33,13 @@ WhatsApp Web vive en el Chrome de la compu de Daniel. Una sesión en la nube sol
 1. **Ahora**: repo, agente de operaciones (solo lectura y avisos) y agente de redes.
 2. **Cuando la compu esté conectada**: operaciones lee los chats de WhatsApp y actualiza el Sheet.
 3. **Después** (según la auditoría): CRM mayorista, entregas, cotizador JPEG, finanzas y dashboard.
+
+## Tareas programadas (claude.ai/code/routines)
+
+| Tarea | Horario (Costa Rica) | Archivo |
+|---|---|---|
+| Agente de operaciones | :07 de cada hora, 8–20, lun–sáb | `agentes/operaciones.md` |
+| Agente de redes (ronda corta) | :37 de cada hora, 8–20, lun–sáb | `agentes/redes.md` |
+| Agente de redes (ronda semanal) | domingo 17:23 | `agentes/redes.md` |
+
+Cada ronda abre una sesión nueva, clona este repo y sigue sus archivos. Necesitan los conectores **Claude Docs** (Sheet) y **Metricool**, que se agregan en la página de cada tarea.
